@@ -1,0 +1,160 @@
+---
+import Layout from '../layouts/Layout.astro';
+
+const techServices = [
+    {
+        title: 'Enterprise Systems & ERP',
+        icon: '<svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 7v10c0 2.21 3.582 4 8 4s8-1.79 8-4V7M4 7c0 2.21 3.582 4 8 4s8-1.79 8-4M4 7c0-2.21 3.582-4 8-4s8 1.79 8 4m0 5c0 2.21-3.582 4-8 4s-8-1.79-8-4" /></svg>',
+        description: 'Implementation, optimization, and integration of enterprise resource planning systems tailored for your industry.',
+        capabilities: ['SAP, Oracle, and Microsoft Dynamics', 'System integration & migration', 'Custom module development', 'Performance tuning & optimization']
+    },
+    {
+        title: 'Cloud & Infrastructure',
+        icon: '<svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3 15a4 4 0 004 4h9a5 5 0 10-.1-9.999 5.002 5.002 0 10-9.78 2.096A4.001 4.001 0 003 15z" /></svg>',
+        description: 'Modernize your infrastructure with cloud-native architectures, hybrid cloud strategies, and secure, scalable platforms.',
+        capabilities: ['Cloud migration strategy', 'AWS, Azure, GCP deployment', 'Infrastructure as Code', 'Security & compliance']
+    },
+    {
+        title: 'Data Analytics & AI',
+        icon: '<svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z" /></svg>',
+        description: 'Unlock the power of your data with advanced analytics, machine learning, and AI-driven decision-making capabilities.',
+        capabilities: ['Business intelligence platforms', 'Predictive analytics & ML models', 'Data warehouse & lake design', 'AI strategy & implementation']
+    },
+    {
+        title: 'Digital Platforms & Applications',
+        icon: '<svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" /></svg>',
+        description: 'Build and modernize digital platforms that enhance customer experience, streamline operations, and drive revenue growth.',
+        capabilities: ['Web & mobile application development', 'API design & microservices', 'E-commerce & digital commerce', 'UI/UX design & prototyping']
+    },
+    {
+        title: 'Cybersecurity & Compliance',
+        icon: '<svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" /></svg>',
+        description: 'Protect your critical assets with comprehensive security strategies, compliance frameworks, and risk management programs.',
+        capabilities: ['Security assessment & auditing', 'Regulatory compliance (HIPAA, SOX, GDPR)', 'Incident response planning', 'Identity & access management']
+    },
+    {
+        title: 'IoT & Connected Systems',
+        icon: '<svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M8.111 16.404a5.5 5.5 0 017.778 0M12 20h.01m-7.08-7.071c3.904-3.905 10.236-3.905 14.141 0M1.394 9.393c5.857-5.858 15.355-5.858 21.213 0" /></svg>',
+        description: 'Connect your physical and digital worlds with IoT solutions for smart manufacturing, supply chain visibility, and product intelligence.',
+        capabilities: ['IoT architecture & platform selection', 'Sensor integration & edge computing', 'Real-time monitoring dashboards', 'Predictive maintenance solutions']
+    }
+];
+---
+
+<Layout title="Technology Services" description="Karoti technology services - digital transformation, enterprise systems, cloud, data analytics, and IoT solutions.">
+    <!-- Hero -->
+    <section class="relative overflow-hidden bg-neutral-900 text-white">
+        <div class="absolute inset-0">
+            <img
+                src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1920&q=80"
+                alt="Technology solutions"
+                class="w-full h-full object-cover opacity-25"
+            />
+            <div class="gradient-overlay"></div>
+        </div>
+        <div class="container-wide relative z-10 py-20 sm:py-32">
+            <p class="text-accent font-semibold text-sm uppercase tracking-widest mb-4">Technology Services</p>
+            <h1 class="text-white mb-6">Digital Transformation & IT Solutions</h1>
+            <p class="text-neutral-300 text-lg max-w-2xl">We help organizations harness technology as a strategic enabler, bridging the gap between industry expertise and digital innovation to accelerate business outcomes.</p>
+        </div>
+    </section>
+
+    <!-- Approach -->
+    <section class="section-padding bg-white">
+        <div class="container-wide">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <p class="section-subtitle">Our Approach</p>
+                    <h2 class="mb-4">Technology That Serves Your Business</h2>
+                    <p class="text-neutral-600 text-lg mb-6">Technology is only valuable when it drives measurable business results. Our approach starts with understanding your industry-specific challenges, then designs and implements solutions that deliver real impact.</p>
+                    <div class="space-y-4">
+                        {['Industry-first: solutions designed for your sector\'s unique needs', 'Lifecycle-aligned: technology support at every product stage', 'Vendor-agnostic: we recommend the best fit, not a single platform', 'Results-driven: clear KPIs and measurable outcomes'].map(item => (
+                            <div class="flex items-start gap-3">
+                                <svg class="w-5 h-5 text-accent flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" /></svg>
+                                <span class="text-neutral-600">{item}</span>
+                            </div>
+                        ))}
+                    </div>
+                </div>
+                <div>
+                    <img
+                        src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=800&q=80"
+                        alt="Technology strategy"
+                        class="rounded-xl shadow-lg w-full"
+                    />
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Grid -->
+    <section class="section-padding bg-neutral-50">
+        <div class="container-wide">
+            <div class="text-center mb-16">
+                <p class="section-subtitle">Capabilities</p>
+                <h2 class="mb-4">Technology Service Areas</h2>
+                <p class="text-neutral-500 max-w-2xl mx-auto text-lg">Comprehensive technology consulting and implementation services to modernize your operations and drive competitive advantage.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                {techServices.map((service) => (
+                    <div class="card">
+                        <div class="card-body">
+                            <div class="w-14 h-14 bg-primary/10 rounded-lg flex items-center justify-center text-primary mb-5" set:html={service.icon} />
+                            <h3 class="text-lg font-semibold text-neutral-900 mb-3">{service.title}</h3>
+                            <p class="text-neutral-500 text-sm mb-4">{service.description}</p>
+                            <ul class="space-y-2">
+                                {service.capabilities.map(cap => (
+                                    <li class="flex items-center gap-2 text-sm text-neutral-600">
+                                        <span class="w-1.5 h-1.5 bg-accent rounded-full flex-shrink-0"></span>
+                                        {cap}
+                                    </li>
+                                ))}
+                            </ul>
+                        </div>
+                    </div>
+                ))}
+            </div>
+        </div>
+    </section>
+
+    <!-- Industry-Specific Tech -->
+    <section class="section-padding bg-white">
+        <div class="container-wide">
+            <div class="text-center mb-16">
+                <p class="section-subtitle">Industry Solutions</p>
+                <h2 class="mb-4">Technology Tailored to Your Sector</h2>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                {[
+                    { industry: 'Life Sciences', items: ['Clinical trial management systems', 'Regulatory information management', 'Pharmacovigilance platforms', 'Lab information systems'] },
+                    { industry: 'Manufacturing', items: ['MES & shop floor systems', 'Digital twin platforms', 'Predictive maintenance IoT', 'Supply chain control towers'] },
+                    { industry: 'Automotive', items: ['PLM & ALM platforms', 'Connected vehicle platforms', 'ADAS simulation & testing', 'Dealer management systems'] },
+                    { industry: 'Retail', items: ['E-commerce platforms', 'POS & unified commerce', 'Customer data platforms', 'Inventory & OMS solutions'] }
+                ].map(sector => (
+                    <div class="bg-neutral-50 rounded-xl p-6">
+                        <h4 class="font-semibold text-primary mb-4">{sector.industry}</h4>
+                        <ul class="space-y-3">
+                            {sector.items.map(item => (
+                                <li class="flex items-start gap-2 text-sm text-neutral-600">
+                                    <svg class="w-4 h-4 text-secondary flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" /></svg>
+                                    {item}
+                                </li>
+                            ))}
+                        </ul>
+                    </div>
+                ))}
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="section-padding bg-primary text-white">
+        <div class="container-wide text-center">
+            <h2 class="text-white mb-4">Let Technology Accelerate Your Growth</h2>
+            <p class="text-neutral-300 text-lg max-w-2xl mx-auto mb-8">From strategy to implementation, our technology consultants partner with you to deliver solutions that drive real business outcomes.</p>
+            <a href="/contact" class="btn btn-accent btn-lg">Discuss Your Technology Needs</a>
+        </div>
+    </section>
+</Layout>

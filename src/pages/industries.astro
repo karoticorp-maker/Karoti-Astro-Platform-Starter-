@@ -1,0 +1,125 @@
+---
+import Layout from '../layouts/Layout.astro';
+
+const industries = [
+    {
+        id: 'life-sciences',
+        name: 'Life Sciences',
+        tagline: 'From Discovery to Patient Impact',
+        image: 'https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?auto=format&fit=crop&w=1200&q=80',
+        description: 'Karoti partners with pharmaceutical, biotechnology, and medical device companies to navigate the complex journey from research through commercialization. Our deep domain expertise spans regulatory affairs, clinical development, and commercial operations.',
+        services: [
+            { title: 'Regulatory Strategy', desc: 'FDA, EMA, and global regulatory submissions, compliance, and lifecycle management.' },
+            { title: 'Clinical Operations', desc: 'Trial design, site management, data management, and pharmacovigilance.' },
+            { title: 'Commercial Launch', desc: 'Market access, pricing strategy, KOL engagement, and launch excellence.' },
+            { title: 'Quality & Compliance', desc: 'GxP compliance, quality systems, audits, and CAPA management.' },
+            { title: 'Supply Chain', desc: 'Cold chain logistics, CMO management, and distribution optimization.' },
+            { title: 'Digital Health', desc: 'Digital therapeutics strategy, real-world evidence, and data analytics.' }
+        ]
+    },
+    {
+        id: 'manufacturing',
+        name: 'Manufacturing',
+        tagline: 'Operational Excellence at Scale',
+        image: 'https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=1200&q=80',
+        description: 'We help manufacturers optimize operations, embrace Industry 4.0, and build resilient supply chains. From lean transformation to smart factory implementation, our consultants drive measurable improvements.',
+        services: [
+            { title: 'Lean Manufacturing', desc: 'Value stream mapping, waste reduction, and continuous improvement programs.' },
+            { title: 'Industry 4.0', desc: 'IoT integration, digital twins, predictive maintenance, and smart factory design.' },
+            { title: 'Supply Chain Resilience', desc: 'Risk mitigation, supplier diversification, and demand planning optimization.' },
+            { title: 'Quality Engineering', desc: 'Six Sigma, SPC, FMEA, and total quality management systems.' },
+            { title: 'Process Optimization', desc: 'Production efficiency, capacity planning, and throughput improvement.' },
+            { title: 'Sustainability', desc: 'Green manufacturing, carbon reduction strategies, and circular economy models.' }
+        ]
+    },
+    {
+        id: 'automotive',
+        name: 'Automotive',
+        tagline: 'Driving the Future of Mobility',
+        image: 'https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?auto=format&fit=crop&w=1200&q=80',
+        description: 'The automotive industry faces unprecedented disruption from electrification, autonomy, and connected vehicles. Karoti helps OEMs, Tier 1 suppliers, and mobility companies navigate this transformation with strategic clarity.',
+        services: [
+            { title: 'EV Transition Strategy', desc: 'Electric vehicle program planning, battery supply chain, and charging infrastructure.' },
+            { title: 'ADAS & Autonomy', desc: 'Advanced driver assistance systems, validation, and autonomous vehicle roadmaps.' },
+            { title: 'Connected Vehicle', desc: 'V2X strategy, telematics platforms, and over-the-air update architectures.' },
+            { title: 'Product Development', desc: 'APQP, PPAP, and automotive product lifecycle management.' },
+            { title: 'Supplier Management', desc: 'Supplier quality, IATF 16949, and tier management optimization.' },
+            { title: 'Aftermarket Strategy', desc: 'Parts lifecycle, service network optimization, and customer retention.' }
+        ]
+    },
+    {
+        id: 'retail',
+        name: 'Retail',
+        tagline: 'Reimagining the Customer Experience',
+        image: 'https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=1200&q=80',
+        description: 'Retail is being reshaped by changing consumer expectations, digital commerce, and supply chain complexity. We help retailers and consumer brands build winning strategies that span physical and digital channels.',
+        services: [
+            { title: 'Omnichannel Strategy', desc: 'Unified commerce, channel integration, and seamless customer journeys.' },
+            { title: 'Product Merchandising', desc: 'Assortment planning, category management, and PLM implementation.' },
+            { title: 'Supply Chain & Logistics', desc: 'Fulfillment optimization, last-mile delivery, and inventory management.' },
+            { title: 'Customer Analytics', desc: 'Customer segmentation, personalization, and loyalty program design.' },
+            { title: 'Digital Commerce', desc: 'E-commerce platform strategy, marketplace management, and D2C channels.' },
+            { title: 'Store Experience', desc: 'Store of the future, visual merchandising, and experiential retail.' }
+        ]
+    }
+];
+---
+
+<Layout title="Industries" description="Karoti serves Life Sciences, Manufacturing, Automotive, and Retail industries with specialized consulting.">
+    <!-- Hero -->
+    <section class="relative overflow-hidden bg-neutral-900 text-white">
+        <div class="absolute inset-0">
+            <img
+                src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1920&q=80"
+                alt="Industry expertise"
+                class="w-full h-full object-cover opacity-25"
+            />
+            <div class="gradient-overlay"></div>
+        </div>
+        <div class="container-wide relative z-10 py-20 sm:py-32">
+            <p class="text-accent font-semibold text-sm uppercase tracking-widest mb-4">Industries</p>
+            <h1 class="text-white mb-6">Specialized Expertise Where It Matters</h1>
+            <p class="text-neutral-300 text-lg max-w-2xl">Deep domain knowledge across four key sectors, delivering consulting services tailored to the unique challenges and regulatory requirements of each industry.</p>
+        </div>
+    </section>
+
+    <!-- Industry Sections -->
+    {industries.map((industry, index) => (
+        <section id={industry.id} class:list={['section-padding', index % 2 === 0 ? 'bg-white' : 'bg-neutral-50']}>
+            <div class="container-wide">
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center mb-12">
+                    <div class:list={[index % 2 !== 0 && 'lg:order-2']}>
+                        <img
+                            src={industry.image}
+                            alt={industry.name}
+                            class="rounded-xl shadow-lg w-full aspect-[16/10] object-cover"
+                        />
+                    </div>
+                    <div class:list={[index % 2 !== 0 && 'lg:order-1']}>
+                        <p class="section-subtitle">{industry.tagline}</p>
+                        <h2 class="mb-4">{industry.name}</h2>
+                        <p class="text-neutral-600 text-lg leading-relaxed">{industry.description}</p>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                    {industry.services.map((service) => (
+                        <div class="bg-white rounded-lg border border-neutral-200 p-6 hover:shadow-md transition-shadow">
+                            <h4 class="font-semibold text-neutral-900 mb-2">{service.title}</h4>
+                            <p class="text-neutral-500 text-sm">{service.desc}</p>
+                        </div>
+                    ))}
+                </div>
+            </div>
+        </section>
+    ))}
+
+    <!-- Cross-Industry CTA -->
+    <section class="section-padding bg-primary text-white">
+        <div class="container-wide text-center">
+            <h2 class="text-white mb-4">Need Industry-Specific Guidance?</h2>
+            <p class="text-neutral-300 text-lg max-w-2xl mx-auto mb-8">Our consultants bring years of hands-on experience in your sector. Let us show you how we can address your specific challenges.</p>
+            <a href="/contact" class="btn btn-accent btn-lg">Talk to an Industry Expert</a>
+        </div>
+    </section>
+</Layout>

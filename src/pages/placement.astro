@@ -1,0 +1,170 @@
+---
+import Layout from '../layouts/Layout.astro';
+
+const placementAreas = [
+    {
+        title: 'Management Consulting',
+        description: 'Strategic and operational consultants with deep industry domain expertise.',
+        roles: ['Strategy Consultants', 'Operations Managers', 'Program Directors', 'Business Analysts', 'Change Management Leads']
+    },
+    {
+        title: 'Technology & Digital',
+        description: 'Technical professionals who bridge the gap between technology and business.',
+        roles: ['Solutions Architects', 'Data Engineers & Scientists', 'Cloud Infrastructure Specialists', 'Full-Stack Developers', 'Cybersecurity Analysts']
+    },
+    {
+        title: 'Regulatory & Quality',
+        description: 'Compliance and quality professionals for regulated industries.',
+        roles: ['Regulatory Affairs Specialists', 'Quality Assurance Managers', 'Validation Engineers', 'Compliance Officers', 'Auditors']
+    },
+    {
+        title: 'Supply Chain & Operations',
+        description: 'Professionals who optimize production, logistics, and procurement.',
+        roles: ['Supply Chain Managers', 'Procurement Specialists', 'Logistics Coordinators', 'Production Planners', 'Lean/Six Sigma Experts']
+    },
+    {
+        title: 'Product & Engineering',
+        description: 'Technical experts who bring products from concept to market.',
+        roles: ['Product Managers', 'R&D Scientists', 'Design Engineers', 'Process Engineers', 'Project Managers']
+    },
+    {
+        title: 'Executive & Leadership',
+        description: 'Senior leaders and C-suite professionals for transformational roles.',
+        roles: ['Chief Technology Officers', 'VP of Operations', 'Directors of Strategy', 'Heads of Digital', 'Transformation Leaders']
+    }
+];
+---
+
+<Layout title="Placement Services" description="Karoti placement services - expert talent sourcing for consulting, technology, and leadership roles across industries.">
+    <!-- Hero -->
+    <section class="relative overflow-hidden bg-neutral-900 text-white">
+        <div class="absolute inset-0">
+            <img
+                src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1920&q=80"
+                alt="Professional team collaboration"
+                class="w-full h-full object-cover opacity-25"
+            />
+            <div class="gradient-overlay"></div>
+        </div>
+        <div class="container-wide relative z-10 py-20 sm:py-32">
+            <p class="text-accent font-semibold text-sm uppercase tracking-widest mb-4">Placement Services</p>
+            <h1 class="text-white mb-6">The Right Talent for Critical Roles</h1>
+            <p class="text-neutral-300 text-lg max-w-2xl">We source and place industry-specialized professionals who bring immediate impact. Our deep network and domain expertise ensure the right fit for both client and candidate.</p>
+        </div>
+    </section>
+
+    <!-- How We Work -->
+    <section class="section-padding bg-white">
+        <div class="container-wide">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <img
+                        src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?auto=format&fit=crop&w=800&q=80"
+                        alt="Placement process"
+                        class="rounded-xl shadow-lg w-full"
+                    />
+                </div>
+                <div>
+                    <p class="section-subtitle">How We Work</p>
+                    <h2 class="mb-6">A Placement Process Built on Expertise</h2>
+                    <div class="space-y-6">
+                        {[
+                            { step: '01', title: 'Understand', desc: 'We deeply understand your business context, team dynamics, and the specific role requirements.' },
+                            { step: '02', title: 'Source', desc: 'We tap our industry-specific talent network and use targeted outreach to identify qualified candidates.' },
+                            { step: '03', title: 'Evaluate', desc: 'Rigorous screening for technical skills, domain knowledge, and cultural alignment.' },
+                            { step: '04', title: 'Place & Support', desc: 'We manage onboarding and maintain ongoing engagement to ensure long-term success.' }
+                        ].map(item => (
+                            <div class="flex gap-4">
+                                <div class="flex-shrink-0 w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center">
+                                    <span class="text-primary font-bold text-sm">{item.step}</span>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-neutral-900 mb-1">{item.title}</h4>
+                                    <p class="text-neutral-500 text-sm">{item.desc}</p>
+                                </div>
+                            </div>
+                        ))}
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Placement Areas -->
+    <section class="section-padding bg-neutral-50">
+        <div class="container-wide">
+            <div class="text-center mb-16">
+                <p class="section-subtitle">Functional Areas</p>
+                <h2 class="mb-4">Talent Across Disciplines</h2>
+                <p class="text-neutral-500 max-w-2xl mx-auto text-lg">We place professionals across a wide range of functional areas, all with industry-specific expertise in Life Sciences, Manufacturing, Automotive, or Retail.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                {placementAreas.map((area) => (
+                    <div class="card">
+                        <div class="card-body">
+                            <h3 class="text-lg font-semibold text-neutral-900 mb-2">{area.title}</h3>
+                            <p class="text-neutral-500 text-sm mb-4">{area.description}</p>
+                            <ul class="space-y-2">
+                                {area.roles.map(role => (
+                                    <li class="flex items-center gap-2 text-sm text-neutral-600">
+                                        <span class="w-1.5 h-1.5 bg-primary rounded-full flex-shrink-0"></span>
+                                        {role}
+                                    </li>
+                                ))}
+                            </ul>
+                        </div>
+                    </div>
+                ))}
+            </div>
+        </div>
+    </section>
+
+    <!-- Engagement Models -->
+    <section class="section-padding bg-white">
+        <div class="container-wide">
+            <div class="text-center mb-16">
+                <p class="section-subtitle">Engagement Models</p>
+                <h2 class="mb-4">Flexible Placement Options</h2>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-8">
+                {[
+                    {
+                        title: 'Contract',
+                        desc: 'Short to medium-term professionals for project-based needs, seasonal demands, or interim coverage.',
+                        icon: '<svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>'
+                    },
+                    {
+                        title: 'Contract-to-Hire',
+                        desc: 'Evaluate candidates on the job before making a permanent commitment. Reduced risk with full flexibility.',
+                        icon: '<svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M8 7h12m0 0l-4-4m4 4l-4 4m0 6H4m0 0l4 4m-4-4l4-4" /></svg>'
+                    },
+                    {
+                        title: 'Direct Hire',
+                        desc: 'Permanent placements for critical roles. Full-cycle recruitment with deep industry candidate pools.',
+                        icon: '<svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" /></svg>'
+                    }
+                ].map(model => (
+                    <div class="text-center p-8 bg-neutral-50 rounded-xl">
+                        <div class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center text-primary mx-auto mb-5" set:html={model.icon} />
+                        <h3 class="text-lg font-semibold text-neutral-900 mb-3">{model.title}</h3>
+                        <p class="text-neutral-500 text-sm">{model.desc}</p>
+                    </div>
+                ))}
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="section-padding bg-primary text-white">
+        <div class="container-wide text-center">
+            <h2 class="text-white mb-4">Find the Talent You Need</h2>
+            <p class="text-neutral-300 text-lg max-w-2xl mx-auto mb-8">Whether you need a single specialist or a full team, our placement services deliver qualified, industry-experienced professionals ready to make an impact.</p>
+            <div class="flex flex-wrap justify-center gap-4">
+                <a href="/contact" class="btn btn-accent btn-lg">Hire Talent</a>
+                <a href="/contact" class="btn btn-lg border-2 border-white text-white hover:bg-white hover:text-neutral-900">Submit Your Resume</a>
+            </div>
+        </div>
+    </section>
+</Layout>
