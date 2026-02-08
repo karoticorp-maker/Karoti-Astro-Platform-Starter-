@@ -1,0 +1,177 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout title="Services" description="Karoti consulting services aligned to the full product lifecycle - from discovery through maturity.">
+    <!-- Hero -->
+    <section class="relative overflow-hidden bg-neutral-900 text-white">
+        <div class="absolute inset-0">
+            <img
+                src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1920&q=80"
+                alt="Business strategy session"
+                class="w-full h-full object-cover opacity-25"
+            />
+            <div class="gradient-overlay"></div>
+        </div>
+        <div class="container-wide relative z-10 py-20 sm:py-32">
+            <p class="text-accent font-semibold text-sm uppercase tracking-widest mb-4">Our Services</p>
+            <h1 class="text-white mb-6">Consulting Aligned to the Product Lifecycle</h1>
+            <p class="text-neutral-300 text-lg max-w-2xl">We deliver measurable value at every phase of your product's journey, from initial concept through market maturity and beyond.</p>
+        </div>
+    </section>
+
+    <!-- Product Lifecycle Overview -->
+    <section class="section-padding bg-white">
+        <div class="container-wide">
+            <div class="text-center mb-16">
+                <p class="section-subtitle">End-to-End Expertise</p>
+                <h2 class="mb-4">The Product Lifecycle Framework</h2>
+                <p class="text-neutral-500 max-w-3xl mx-auto text-lg">Our consulting methodology is structured around the five critical stages of product lifecycle management, ensuring targeted expertise where and when it matters most.</p>
+            </div>
+
+            <!-- Stage 1: Discovery -->
+            <div id="discovery" class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center mb-20">
+                <div>
+                    <img
+                        src="https://images.unsplash.com/photo-1553877522-43269d4ea984?auto=format&fit=crop&w=800&q=80"
+                        alt="Discovery and research phase"
+                        class="rounded-xl shadow-lg w-full"
+                    />
+                </div>
+                <div>
+                    <div class="inline-flex items-center gap-2 bg-primary/10 text-primary rounded-full px-4 py-1 text-sm font-semibold mb-4">
+                        <span class="w-6 h-6 bg-primary text-white rounded-full flex items-center justify-center text-xs">1</span>
+                        Discovery Phase
+                    </div>
+                    <h3 class="mb-4">Market Research & Feasibility</h3>
+                    <p class="text-neutral-600 mb-6">We help you identify market opportunities, validate product concepts, and build the business case for investment.</p>
+                    <ul class="space-y-3">
+                        {['Market landscape analysis & competitive intelligence', 'Customer needs assessment & voice of customer', 'Feasibility studies & risk assessment', 'Regulatory landscape mapping', 'Business case development & ROI modeling'].map(item => (
+                            <li class="flex items-start gap-3">
+                                <svg class="w-5 h-5 text-secondary flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" /></svg>
+                                <span class="text-neutral-600">{item}</span>
+                            </li>
+                        ))}
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Stage 2: Development -->
+            <div id="development" class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center mb-20">
+                <div class="lg:order-2">
+                    <img
+                        src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=800&q=80"
+                        alt="Product development phase"
+                        class="rounded-xl shadow-lg w-full"
+                    />
+                </div>
+                <div class="lg:order-1">
+                    <div class="inline-flex items-center gap-2 bg-primary/10 text-primary rounded-full px-4 py-1 text-sm font-semibold mb-4">
+                        <span class="w-6 h-6 bg-primary text-white rounded-full flex items-center justify-center text-xs">2</span>
+                        Development Phase
+                    </div>
+                    <h3 class="mb-4">Design, Prototype & Validate</h3>
+                    <p class="text-neutral-600 mb-6">Transform validated concepts into production-ready products with our engineering and regulatory expertise.</p>
+                    <ul class="space-y-3">
+                        {['Product design & engineering support', 'Prototype development & testing', 'Regulatory compliance & submission strategy', 'Quality management system design', 'Supply chain design & vendor qualification'].map(item => (
+                            <li class="flex items-start gap-3">
+                                <svg class="w-5 h-5 text-secondary flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" /></svg>
+                                <span class="text-neutral-600">{item}</span>
+                            </li>
+                        ))}
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Stage 3: Launch -->
+            <div id="launch" class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center mb-20">
+                <div>
+                    <img
+                        src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=80"
+                        alt="Product launch phase"
+                        class="rounded-xl shadow-lg w-full"
+                    />
+                </div>
+                <div>
+                    <div class="inline-flex items-center gap-2 bg-primary/10 text-primary rounded-full px-4 py-1 text-sm font-semibold mb-4">
+                        <span class="w-6 h-6 bg-primary text-white rounded-full flex items-center justify-center text-xs">3</span>
+                        Launch Phase
+                    </div>
+                    <h3 class="mb-4">Go-to-Market & Commercialization</h3>
+                    <p class="text-neutral-600 mb-6">Execute a successful product launch with strategic planning, operational readiness, and market activation.</p>
+                    <ul class="space-y-3">
+                        {['Go-to-market strategy & commercial planning', 'Launch readiness assessment & execution', 'Manufacturing scale-up & process validation', 'Channel strategy & distribution setup', 'Sales enablement & training programs'].map(item => (
+                            <li class="flex items-start gap-3">
+                                <svg class="w-5 h-5 text-secondary flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" /></svg>
+                                <span class="text-neutral-600">{item}</span>
+                            </li>
+                        ))}
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Stage 4: Growth -->
+            <div id="growth" class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center mb-20">
+                <div class="lg:order-2">
+                    <img
+                        src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=80"
+                        alt="Growth and optimization phase"
+                        class="rounded-xl shadow-lg w-full"
+                    />
+                </div>
+                <div class="lg:order-1">
+                    <div class="inline-flex items-center gap-2 bg-primary/10 text-primary rounded-full px-4 py-1 text-sm font-semibold mb-4">
+                        <span class="w-6 h-6 bg-primary text-white rounded-full flex items-center justify-center text-xs">4</span>
+                        Growth Phase
+                    </div>
+                    <h3 class="mb-4">Scale & Optimize</h3>
+                    <p class="text-neutral-600 mb-6">Maximize market share and profitability through operational optimization and strategic expansion.</p>
+                    <ul class="space-y-3">
+                        {['Market expansion & geographic scaling', 'Operational efficiency & cost optimization', 'Product line extension strategy', 'Customer success & retention programs', 'Performance analytics & continuous improvement'].map(item => (
+                            <li class="flex items-start gap-3">
+                                <svg class="w-5 h-5 text-secondary flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" /></svg>
+                                <span class="text-neutral-600">{item}</span>
+                            </li>
+                        ))}
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Stage 5: Maturity -->
+            <div id="maturity" class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <img
+                        src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=800&q=80"
+                        alt="Maturity and portfolio management"
+                        class="rounded-xl shadow-lg w-full"
+                    />
+                </div>
+                <div>
+                    <div class="inline-flex items-center gap-2 bg-primary/10 text-primary rounded-full px-4 py-1 text-sm font-semibold mb-4">
+                        <span class="w-6 h-6 bg-primary text-white rounded-full flex items-center justify-center text-xs">5</span>
+                        Maturity Phase
+                    </div>
+                    <h3 class="mb-4">Sustain, Transition & Renew</h3>
+                    <p class="text-neutral-600 mb-6">Manage mature products strategically with lifecycle extension, portfolio rationalization, and next-generation planning.</p>
+                    <ul class="space-y-3">
+                        {['Product portfolio rationalization', 'Lifecycle extension & refresh strategies', 'Sunset planning & market withdrawal', 'Next-generation product roadmapping', 'Knowledge transfer & organizational readiness'].map(item => (
+                            <li class="flex items-start gap-3">
+                                <svg class="w-5 h-5 text-secondary flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" /></svg>
+                                <span class="text-neutral-600">{item}</span>
+                            </li>
+                        ))}
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="section-padding bg-primary text-white">
+        <div class="container-wide text-center">
+            <h2 class="text-white mb-4">Ready to Optimize Your Product Lifecycle?</h2>
+            <p class="text-neutral-300 text-lg max-w-2xl mx-auto mb-8">Our consultants bring industry-specific expertise to every phase. Let us help you turn product potential into market success.</p>
+            <a href="/contact" class="btn btn-accent btn-lg">Schedule a Consultation</a>
+        </div>
+    </section>
+</Layout>

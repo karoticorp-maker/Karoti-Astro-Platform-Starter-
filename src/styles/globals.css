@@ -2,77 +2,102 @@
 
 @theme {
     --font-sans: 'Inter Variable', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
-    --color-primary: #f67280;
-    --color-primary-content: #101828;
-    --color-complementary: #355c7d;
-    --background-image-noise: linear-gradient(
-            to bottom,
-            color-mix(in oklab, var(--color-gray-950) 0%, transparent),
-            color-mix(in oklab, var(--color-gray-950) 100%, transparent)
-        ),
-        url('/images/noise.png');
+    --color-primary: #0f4c81;
+    --color-primary-light: #1a6bb5;
+    --color-primary-dark: #0a3558;
+    --color-accent: #e8a838;
+    --color-accent-light: #f0c060;
+    --color-secondary: #2d6a4f;
+    --color-secondary-light: #40916c;
+    --color-neutral-50: #f8fafc;
+    --color-neutral-100: #f1f5f9;
+    --color-neutral-200: #e2e8f0;
+    --color-neutral-300: #cbd5e1;
+    --color-neutral-400: #94a3b8;
+    --color-neutral-500: #64748b;
+    --color-neutral-600: #475569;
+    --color-neutral-700: #334155;
+    --color-neutral-800: #1e293b;
+    --color-neutral-900: #0f172a;
 }
 
 @layer base {
+    html {
+        scroll-behavior: smooth;
+    }
+
+    body {
+        @apply text-neutral-700 bg-white;
+    }
+
     h1 {
-        @apply text-4xl font-bold tracking-tight sm:text-5xl;
+        @apply text-4xl font-bold tracking-tight text-neutral-900 sm:text-5xl;
     }
 
     h2 {
-        @apply text-2xl font-bold sm:text-3xl;
+        @apply text-2xl font-bold text-neutral-900 sm:text-3xl;
     }
 
-    a:not(.btn) {
-        @apply underline transition hover:opacity-80;
+    h3 {
+        @apply text-xl font-semibold text-neutral-800 sm:text-2xl;
     }
 
-    pre {
-        @apply p-6 overflow-x-auto rounded-lg;
+    h4 {
+        @apply text-lg font-semibold text-neutral-800;
     }
 
-    :not(pre) > code {
-        @apply px-1 py-0.5 font-mono rounded bg-gray-900 text-primary;
-        font-size: 0.9em;
+    a:not(.btn):not(.nav-link):not(.footer-link) {
+        @apply text-primary underline transition hover:text-primary-light;
     }
 }
 
 @layer components {
-    .markdown {
-        > * {
-            @apply my-6;
-        }
-
-        :where(h1, h2) {
-            @apply mt-12 mb-6;
-        }
-
-        > :first-child {
-            @apply mt-0;
-        }
-
-        > :last-child {
-            @apply mb-0;
-        }
+    .btn {
+        @apply inline-flex items-center justify-center gap-2 cursor-pointer text-center font-semibold no-underline transition-all duration-200 rounded-md;
+        padding: var(--btn-py, 0.75rem) var(--btn-px, 1.5rem);
+        font-size: var(--btn-font-size, 0.875rem);
     }
 
-    .btn {
-        @apply inline-flex items-center justify-center gap-2 bg-primary text-primary-content cursor-pointer text-center font-semibold no-underline transition-colors;
-        padding: var(--btn-py, 0.875rem) var(--btn-px, 1.25rem);
-        font-size: var(--btn-font-size, 0.875rem);
-        border-radius: var(--btn-border-radius, 0.25rem);
+    .btn-primary {
+        @apply bg-primary text-white hover:bg-primary-light shadow-md hover:shadow-lg;
+    }
 
-        &:hover {
-            @apply bg-primary/85;
-        }
+    .btn-accent {
+        @apply bg-accent text-neutral-900 hover:bg-accent-light shadow-md hover:shadow-lg;
+    }
 
-        &:disabled {
-            @apply text-gray-400 bg-gray-700;
-        }
+    .btn-outline {
+        @apply border-2 border-primary text-primary hover:bg-primary hover:text-white;
     }
 
     .btn-lg {
         --btn-font-size: 1.125rem;
-        --btn-px: 1.5rem;
-        --btn-py: 1.125rem;
+        --btn-px: 2rem;
+        --btn-py: 1rem;
+    }
+
+    .section-padding {
+        @apply py-16 sm:py-24;
+    }
+
+    .container-wide {
+        @apply w-full max-w-7xl mx-auto px-6 sm:px-8;
+    }
+
+    .card {
+        @apply bg-white rounded-xl shadow-md border border-neutral-100 overflow-hidden transition-all duration-300 hover:shadow-xl hover:-translate-y-1;
+    }
+
+    .card-body {
+        @apply p-6 sm:p-8;
+    }
+
+    .gradient-overlay {
+        @apply absolute inset-0;
+        background: linear-gradient(135deg, rgba(15,76,129,0.9) 0%, rgba(10,53,88,0.95) 100%);
+    }
+
+    .section-subtitle {
+        @apply text-sm font-semibold uppercase tracking-widest text-accent mb-3;
     }
 }

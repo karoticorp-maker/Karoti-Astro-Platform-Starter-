@@ -1,9 +1,84 @@
 ---
+const currentYear = new Date().getFullYear();
 
+const services = [
+    { text: 'Strategy Consulting', href: '/services' },
+    { text: 'Product Lifecycle', href: '/services' },
+    { text: 'Technology Services', href: '/technology' },
+    { text: 'Placement Services', href: '/placement' }
+];
+
+const industries = [
+    { text: 'Life Sciences', href: '/industries#life-sciences' },
+    { text: 'Manufacturing', href: '/industries#manufacturing' },
+    { text: 'Automotive', href: '/industries#automotive' },
+    { text: 'Retail', href: '/industries#retail' }
+];
+
+const company = [
+    { text: 'About Us', href: '/about' },
+    { text: 'Contact', href: '/contact' }
+];
 ---
 
-<footer class="pt-16 pb-12 sm:pt-24 sm:pb-16">
-    <p class="text-sm">
-        <a href="https://docs.netlify.com/frameworks/astro/" class="decoration-dashed text-primary underline-offset-8"> Astro on Netlify </a>
-    </p>
+<footer class="bg-neutral-900 text-neutral-300">
+    <div class="container-wide py-16">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
+            <!-- Brand -->
+            <div class="lg:col-span-1">
+                <a href="/" class="footer-link inline-block mb-4 no-underline">
+                    <img src="/images/karoti-logo.png" alt="Karoti" class="h-10 w-auto brightness-0 invert" />
+                </a>
+                <p class="text-sm text-neutral-400 leading-relaxed">
+                    Business consulting services empowering Life Sciences, Manufacturing, Automotive, and Retail industries through every stage of the product lifecycle.
+                </p>
+            </div>
+
+            <!-- Services -->
+            <div>
+                <h4 class="text-white font-semibold mb-4 text-sm uppercase tracking-wider">Services</h4>
+                <ul class="space-y-2">
+                    {services.map((item) => (
+                        <li>
+                            <a href={item.href} class="footer-link text-sm text-neutral-400 hover:text-white transition-colors no-underline">
+                                {item.text}
+                            </a>
+                        </li>
+                    ))}
+                </ul>
+            </div>
+
+            <!-- Industries -->
+            <div>
+                <h4 class="text-white font-semibold mb-4 text-sm uppercase tracking-wider">Industries</h4>
+                <ul class="space-y-2">
+                    {industries.map((item) => (
+                        <li>
+                            <a href={item.href} class="footer-link text-sm text-neutral-400 hover:text-white transition-colors no-underline">
+                                {item.text}
+                            </a>
+                        </li>
+                    ))}
+                </ul>
+            </div>
+
+            <!-- Company -->
+            <div>
+                <h4 class="text-white font-semibold mb-4 text-sm uppercase tracking-wider">Company</h4>
+                <ul class="space-y-2">
+                    {company.map((item) => (
+                        <li>
+                            <a href={item.href} class="footer-link text-sm text-neutral-400 hover:text-white transition-colors no-underline">
+                                {item.text}
+                            </a>
+                        </li>
+                    ))}
+                </ul>
+            </div>
+        </div>
+
+        <div class="border-t border-neutral-800 mt-12 pt-8 flex flex-col sm:flex-row justify-between items-center gap-4">
+            <p class="text-sm text-neutral-500">&copy; {currentYear} Karoti. All rights reserved.</p>
+        </div>
+    </div>
 </footer>

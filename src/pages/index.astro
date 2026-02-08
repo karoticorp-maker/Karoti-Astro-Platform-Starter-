@@ -1,19 +1,229 @@
 ---
 import Layout from '../layouts/Layout.astro';
-import Markdown from '../components/Markdown.astro';
-
-const explainer = `
-An Astro website can go way beyond static pages - on the right platform.
-
-Netlify supports not only [Streaming SSR](https://docs.astro.build/en/guides/server-side-rendering/#html-streaming) and fast [Edge Middleware](https://docs.astro.build/en/guides/middleware/), but also [on-demand revalidation](https://www.netlify.com/blog/cache-tags-and-purge-api-on-netlify/) and [stale-while-revalidate](https://www.netlify.com/blog/swr-and-fine-grained-cache-control/). 
-Any page or data can be rebuilt only when needed, without site visitors ever getting a performance hit.
-`;
 ---
 
-<Layout title="Welcome to Astro.">
-    <h1 class="mb-10">Netlify Platform Starter for Astro</h1>
-    <Markdown content={explainer} class="mb-10 text-lg" />
-    <p>
-        <a href="https://docs.netlify.com/frameworks/astro/" class="btn btn-lg sm:min-w-64">Read the Docs</a>
-    </p>
+<Layout title="Business Consulting Services">
+    <!-- Hero Section -->
+    <section class="relative overflow-hidden bg-neutral-900 text-white">
+        <div class="absolute inset-0">
+            <img
+                src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=1920&q=80"
+                alt="Modern business consulting"
+                class="w-full h-full object-cover opacity-30"
+            />
+            <div class="gradient-overlay"></div>
+        </div>
+        <div class="container-wide relative z-10 py-24 sm:py-36">
+            <div class="max-w-3xl">
+                <p class="text-accent font-semibold text-sm uppercase tracking-widest mb-4">Business Consulting Services</p>
+                <h1 class="text-white text-4xl sm:text-6xl font-bold leading-tight mb-6">
+                    Driving Growth Across the Product Lifecycle
+                </h1>
+                <p class="text-neutral-300 text-lg sm:text-xl leading-relaxed mb-10 max-w-2xl">
+                    Karoti empowers businesses in Life Sciences, Manufacturing, Automotive, and Retail with expert consulting, technology solutions, and talent placement aligned to every stage of product development.
+                </p>
+                <div class="flex flex-wrap gap-4">
+                    <a href="/services" class="btn btn-accent btn-lg">Explore Our Services</a>
+                    <a href="/contact" class="btn btn-lg border-2 border-white text-white hover:bg-white hover:text-neutral-900">Contact Us</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Industries Section -->
+    <section class="section-padding bg-white">
+        <div class="container-wide">
+            <div class="text-center mb-16">
+                <p class="section-subtitle">Industries We Serve</p>
+                <h2 class="mb-4">Deep Expertise Across Key Sectors</h2>
+                <p class="text-neutral-500 max-w-2xl mx-auto text-lg">Tailored consulting aligned to the unique challenges, regulations, and growth opportunities in each industry.</p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Life Sciences -->
+                <a href="/industries#life-sciences" class="card group no-underline">
+                    <div class="aspect-[4/3] overflow-hidden">
+                        <img
+                            src="https://images.unsplash.com/photo-1579154204601-01588f351e67?auto=format&fit=crop&w=600&q=80"
+                            alt="Life Sciences laboratory"
+                            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                        />
+                    </div>
+                    <div class="card-body">
+                        <div class="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center mb-4">
+                            <svg class="w-6 h-6 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z" /></svg>
+                        </div>
+                        <h3 class="text-lg font-semibold mb-2 text-neutral-900">Life Sciences</h3>
+                        <p class="text-neutral-500 text-sm">Pharma, biotech, and medical devices from discovery through commercialization.</p>
+                    </div>
+                </a>
+
+                <!-- Manufacturing -->
+                <a href="/industries#manufacturing" class="card group no-underline">
+                    <div class="aspect-[4/3] overflow-hidden">
+                        <img
+                            src="https://images.unsplash.com/photo-1565043589221-1a6fd9ae45c7?auto=format&fit=crop&w=600&q=80"
+                            alt="Manufacturing facility"
+                            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                        />
+                    </div>
+                    <div class="card-body">
+                        <div class="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center mb-4">
+                            <svg class="w-6 h-6 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.066 2.573c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.573 1.066c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.066-2.573c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z" /><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" /></svg>
+                        </div>
+                        <h3 class="text-lg font-semibold mb-2 text-neutral-900">Manufacturing</h3>
+                        <p class="text-neutral-500 text-sm">Operational excellence, supply chain optimization, and Industry 4.0 transformation.</p>
+                    </div>
+                </a>
+
+                <!-- Automotive -->
+                <a href="/industries#automotive" class="card group no-underline">
+                    <div class="aspect-[4/3] overflow-hidden">
+                        <img
+                            src="https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?auto=format&fit=crop&w=600&q=80"
+                            alt="Automotive production"
+                            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                        />
+                    </div>
+                    <div class="card-body">
+                        <div class="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center mb-4">
+                            <svg class="w-6 h-6 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z" /></svg>
+                        </div>
+                        <h3 class="text-lg font-semibold mb-2 text-neutral-900">Automotive</h3>
+                        <p class="text-neutral-500 text-sm">Vehicle lifecycle management, EV transition strategy, and connected mobility.</p>
+                    </div>
+                </a>
+
+                <!-- Retail -->
+                <a href="/industries#retail" class="card group no-underline">
+                    <div class="aspect-[4/3] overflow-hidden">
+                        <img
+                            src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=600&q=80"
+                            alt="Retail environment"
+                            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                        />
+                    </div>
+                    <div class="card-body">
+                        <div class="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center mb-4">
+                            <svg class="w-6 h-6 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z" /></svg>
+                        </div>
+                        <h3 class="text-lg font-semibold mb-2 text-neutral-900">Retail</h3>
+                        <p class="text-neutral-500 text-sm">Omnichannel strategy, product merchandising, and customer experience.</p>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Lifecycle Section -->
+    <section class="section-padding bg-neutral-50">
+        <div class="container-wide">
+            <div class="text-center mb-16">
+                <p class="section-subtitle">Our Approach</p>
+                <h2 class="mb-4">Services Aligned to the Product Lifecycle</h2>
+                <p class="text-neutral-500 max-w-2xl mx-auto text-lg">We deliver specialized consulting at every stage, from product conception through market withdrawal, ensuring measurable value throughout.</p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-6">
+                {[
+                    { stage: 'Discovery', icon: '1', desc: 'Market research, ideation, and feasibility analysis' },
+                    { stage: 'Development', icon: '2', desc: 'Product design, prototyping, and regulatory planning' },
+                    { stage: 'Launch', icon: '3', desc: 'Go-to-market strategy, commercialization, and scaling' },
+                    { stage: 'Growth', icon: '4', desc: 'Market expansion, process optimization, and innovation' },
+                    { stage: 'Maturity', icon: '5', desc: 'Portfolio management, lifecycle extension, and transition' }
+                ].map((item) => (
+                    <div class="text-center group">
+                        <div class="w-16 h-16 bg-primary text-white rounded-full flex items-center justify-center mx-auto mb-4 text-xl font-bold group-hover:bg-accent transition-colors duration-300">
+                            {item.icon}
+                        </div>
+                        <h3 class="text-base font-semibold text-neutral-900 mb-2">{item.stage}</h3>
+                        <p class="text-neutral-500 text-sm">{item.desc}</p>
+                    </div>
+                ))}
+            </div>
+
+            <div class="text-center mt-12">
+                <a href="/services" class="btn btn-primary btn-lg">Learn More About Our Services</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technology & Placement Highlights -->
+    <section class="section-padding bg-white">
+        <div class="container-wide">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                <!-- Technology -->
+                <div class="flex flex-col sm:flex-row gap-6 items-start">
+                    <div class="flex-shrink-0">
+                        <img
+                            src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=500&q=80"
+                            alt="Technology services"
+                            class="w-full sm:w-48 h-48 object-cover rounded-xl"
+                        />
+                    </div>
+                    <div>
+                        <p class="section-subtitle">Technology Services</p>
+                        <h3 class="mb-3">Digital Transformation & IT Solutions</h3>
+                        <p class="text-neutral-500 mb-4">Enterprise systems, cloud strategy, data analytics, and digital platforms tailored for your industry.</p>
+                        <a href="/technology" class="btn btn-outline">Explore Technology</a>
+                    </div>
+                </div>
+
+                <!-- Placement -->
+                <div class="flex flex-col sm:flex-row gap-6 items-start">
+                    <div class="flex-shrink-0">
+                        <img
+                            src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=500&q=80"
+                            alt="Placement services"
+                            class="w-full sm:w-48 h-48 object-cover rounded-xl"
+                        />
+                    </div>
+                    <div>
+                        <p class="section-subtitle">Placement Services</p>
+                        <h3 class="mb-3">Expert Talent for Critical Roles</h3>
+                        <p class="text-neutral-500 mb-4">Sourcing and placing industry-specialized professionals across consulting, technology, and leadership roles.</p>
+                        <a href="/placement" class="btn btn-outline">Explore Placement</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Karoti -->
+    <section class="section-padding bg-primary text-white">
+        <div class="container-wide">
+            <div class="text-center mb-16">
+                <p class="text-accent font-semibold text-sm uppercase tracking-widest mb-3">Why Karoti</p>
+                <h2 class="text-white mb-4">A Partner You Can Trust</h2>
+                <p class="text-neutral-300 max-w-2xl mx-auto text-lg">Our multidisciplinary approach combines deep industry knowledge with cutting-edge technology and world-class talent.</p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                {[
+                    { stat: '4', label: 'Core Industries', desc: 'Deep domain expertise' },
+                    { stat: '360\u00B0', label: 'Lifecycle Coverage', desc: 'End-to-end product support' },
+                    { stat: '3-in-1', label: 'Service Model', desc: 'Consulting + Tech + Talent' },
+                    { stat: '100%', label: 'Client Focused', desc: 'Tailored to your needs' }
+                ].map((item) => (
+                    <div class="text-center">
+                        <div class="text-4xl font-bold text-accent mb-2">{item.stat}</div>
+                        <div class="text-white font-semibold mb-1">{item.label}</div>
+                        <div class="text-neutral-300 text-sm">{item.desc}</div>
+                    </div>
+                ))}
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="section-padding bg-neutral-50">
+        <div class="container-wide text-center">
+            <h2 class="mb-4">Ready to Transform Your Business?</h2>
+            <p class="text-neutral-500 text-lg max-w-2xl mx-auto mb-8">Whether you need strategic guidance, technology solutions, or specialized talent, Karoti is ready to help you accelerate growth and drive innovation.</p>
+            <div class="flex flex-wrap justify-center gap-4">
+                <a href="/contact" class="btn btn-primary btn-lg">Get in Touch</a>
+                <a href="/about" class="btn btn-outline btn-lg">Learn About Us</a>
+            </div>
+        </div>
+    </section>
 </Layout>

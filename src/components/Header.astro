@@ -1,30 +1,78 @@
 ---
-import Logo from '../components/Logo.astro';
-
 const navItems = [
     { linkText: 'Home', href: '/' },
-    { linkText: 'Revalidation', href: '/revalidation' },
-    { linkText: 'Image CDN', href: '/image-cdn' },
-    { linkText: 'Edge Function', href: '/edge' },
-    { linkText: 'Blobs', href: '/blobs' }
+    { linkText: 'Services', href: '/services' },
+    { linkText: 'Industries', href: '/industries' },
+    { linkText: 'Technology', href: '/technology' },
+    { linkText: 'Placement', href: '/placement' },
+    { linkText: 'About', href: '/about' },
+    { linkText: 'Contact', href: '/contact' }
 ];
+
+const currentPath = Astro.url.pathname;
 ---
 
-<nav class="flex flex-wrap items-center gap-4 pt-6 pb-16 sm:pt-12 sm:pb-24">
-    <a href="/">
-        <Logo />
-    </a>
-    {
-        !!navItems?.length && (
-            <ul class="flex flex-wrap gap-x-4 gap-y-1">
+<header class="bg-white shadow-sm sticky top-0 z-50">
+    <div class="container-wide">
+        <nav class="flex items-center justify-between py-4">
+            <a href="/" class="nav-link flex items-center gap-3 no-underline">
+                <img src="/images/karoti-logo.png" alt="Karoti" class="h-10 sm:h-12 w-auto" />
+            </a>
+
+            <!-- Mobile menu button -->
+            <button id="mobile-menu-btn" class="sm:hidden p-2 text-neutral-600 hover:text-primary" aria-label="Toggle menu">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path id="menu-icon" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                </svg>
+            </button>
+
+            <!-- Desktop nav -->
+            <ul class="hidden sm:flex items-center gap-1">
                 {navItems.map((item) => (
                     <li>
-                        <a href={item.href} class="inline-block px-1.5 py-1 sm:px-3 sm:py-2">
+                        <a
+                            href={item.href}
+                            class:list={[
+                                'nav-link inline-block px-3 py-2 text-sm font-medium rounded-md transition-colors no-underline',
+                                currentPath === item.href
+                                    ? 'text-primary bg-primary/5'
+                                    : 'text-neutral-600 hover:text-primary hover:bg-neutral-50'
+                            ]}
+                        >
                             {item.linkText}
                         </a>
                     </li>
                 ))}
             </ul>
-        )
-    }
-</nav>
+        </nav>
+
+        <!-- Mobile nav -->
+        <div id="mobile-menu" class="hidden sm:hidden pb-4">
+            <ul class="flex flex-col gap-1">
+                {navItems.map((item) => (
+                    <li>
+                        <a
+                            href={item.href}
+                            class:list={[
+                                'nav-link block px-3 py-2 text-sm font-medium rounded-md transition-colors no-underline',
+                                currentPath === item.href
+                                    ? 'text-primary bg-primary/5'
+                                    : 'text-neutral-600 hover:text-primary hover:bg-neutral-50'
+                            ]}
+                        >
+                            {item.linkText}
+                        </a>
+                    </li>
+                ))}
+            </ul>
+        </div>
+    </div>
+</header>
+
+<script>
+    const btn = document.getElementById('mobile-menu-btn');
+    const menu = document.getElementById('mobile-menu');
+    btn?.addEventListener('click', () => {
+        menu?.classList.toggle('hidden');
+    });
+</script>

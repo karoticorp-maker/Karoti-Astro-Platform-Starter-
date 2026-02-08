@@ -1,0 +1,145 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout title="About Us" description="Learn about Karoti - business consulting services for Life Sciences, Manufacturing, Automotive, and Retail industries.">
+    <!-- Hero -->
+    <section class="relative overflow-hidden bg-neutral-900 text-white">
+        <div class="absolute inset-0">
+            <img
+                src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1920&q=80"
+                alt="Karoti office"
+                class="w-full h-full object-cover opacity-25"
+            />
+            <div class="gradient-overlay"></div>
+        </div>
+        <div class="container-wide relative z-10 py-20 sm:py-32">
+            <p class="text-accent font-semibold text-sm uppercase tracking-widest mb-4">About Karoti</p>
+            <h1 class="text-white mb-6">Business Consulting Built on Industry Expertise</h1>
+            <p class="text-neutral-300 text-lg max-w-2xl">We are a consulting firm dedicated to helping organizations in Life Sciences, Manufacturing, Automotive, and Retail industries achieve lasting growth through the full product lifecycle.</p>
+        </div>
+    </section>
+
+    <!-- Mission & Vision -->
+    <section class="section-padding bg-white">
+        <div class="container-wide">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16">
+                <div>
+                    <p class="section-subtitle">Our Mission</p>
+                    <h2 class="mb-6">Empowering Businesses at Every Stage</h2>
+                    <p class="text-neutral-600 text-lg leading-relaxed mb-6">
+                        Karoti was founded on the belief that great consulting starts with deep industry knowledge. We exist to help our clients navigate complexity, seize opportunities, and build sustainable competitive advantages.
+                    </p>
+                    <p class="text-neutral-600 leading-relaxed">
+                        Our multidisciplinary model brings together management consulting, technology solutions, and talent placement under one roof. This integrated approach means our clients get cohesive, end-to-end support rather than fragmented advice from multiple vendors.
+                    </p>
+                </div>
+                <div>
+                    <img
+                        src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=800&q=80"
+                        alt="Karoti team collaboration"
+                        class="rounded-xl shadow-lg w-full h-full object-cover"
+                    />
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Core Values -->
+    <section class="section-padding bg-neutral-50">
+        <div class="container-wide">
+            <div class="text-center mb-16">
+                <p class="section-subtitle">Our Values</p>
+                <h2 class="mb-4">What Drives Us</h2>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                {[
+                    {
+                        title: 'Industry Depth',
+                        desc: 'We invest deeply in understanding the sectors we serve. Our consultants bring real-world experience from the industries they advise.',
+                        icon: '<svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z" /></svg>'
+                    },
+                    {
+                        title: 'Client Partnership',
+                        desc: 'We embed ourselves in our clients\' challenges. Your success is our measure of performance, and we stand behind our recommendations.',
+                        icon: '<svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z" /></svg>'
+                    },
+                    {
+                        title: 'Measurable Impact',
+                        desc: 'Every engagement is oriented toward concrete, quantifiable outcomes. We track results and hold ourselves accountable.',
+                        icon: '<svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z" /></svg>'
+                    },
+                    {
+                        title: 'Innovation',
+                        desc: 'We continuously evolve our methods and embrace emerging technologies to deliver forward-looking solutions for our clients.',
+                        icon: '<svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z" /></svg>'
+                    }
+                ].map(value => (
+                    <div class="text-center">
+                        <div class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center text-primary mx-auto mb-5" set:html={value.icon} />
+                        <h3 class="text-lg font-semibold text-neutral-900 mb-3">{value.title}</h3>
+                        <p class="text-neutral-500 text-sm">{value.desc}</p>
+                    </div>
+                ))}
+            </div>
+        </div>
+    </section>
+
+    <!-- Service Model -->
+    <section class="section-padding bg-white">
+        <div class="container-wide">
+            <div class="text-center mb-16">
+                <p class="section-subtitle">Our Model</p>
+                <h2 class="mb-4">Three Pillars, One Partner</h2>
+                <p class="text-neutral-500 max-w-2xl mx-auto text-lg">Our integrated service model combines three complementary disciplines to deliver complete business solutions.</p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-8">
+                {[
+                    {
+                        pillar: 'Management Consulting',
+                        desc: 'Strategic advisory, operational improvement, and transformation programs aligned to your product lifecycle.',
+                        link: '/services',
+                        image: 'https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=600&q=80'
+                    },
+                    {
+                        pillar: 'Technology Services',
+                        desc: 'Digital transformation, enterprise systems, cloud, data analytics, and IoT solutions for your industry.',
+                        link: '/technology',
+                        image: 'https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=600&q=80'
+                    },
+                    {
+                        pillar: 'Placement Services',
+                        desc: 'Industry-specialized talent for consulting, technology, leadership, and operational roles.',
+                        link: '/placement',
+                        image: 'https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=600&q=80'
+                    }
+                ].map(item => (
+                    <a href={item.link} class="card group no-underline">
+                        <div class="aspect-[16/10] overflow-hidden">
+                            <img
+                                src={item.image}
+                                alt={item.pillar}
+                                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                            />
+                        </div>
+                        <div class="card-body">
+                            <h3 class="text-lg font-semibold text-neutral-900 mb-2">{item.pillar}</h3>
+                            <p class="text-neutral-500 text-sm">{item.desc}</p>
+                        </div>
+                    </a>
+                ))}
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="section-padding bg-primary text-white">
+        <div class="container-wide text-center">
+            <h2 class="text-white mb-4">Partner With Karoti</h2>
+            <p class="text-neutral-300 text-lg max-w-2xl mx-auto mb-8">Let us show you how our industry expertise, technology capabilities, and talent network can help your organization grow.</p>
+            <a href="/contact" class="btn btn-accent btn-lg">Start a Conversation</a>
+        </div>
+    </section>
+</Layout>
